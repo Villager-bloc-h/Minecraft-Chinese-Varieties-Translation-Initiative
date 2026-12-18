@@ -11,6 +11,16 @@
             "name":"§e关中话§r",
             "region":"§e陕西关中, 中国§r",
             "bidirectional": false
+        },
+        "cjy_ipa":{
+            "name":"§e/tɕiŋ⁴⁵y⁵³/§r",
+            "region":"§e/tsuŋ¹¹kuəʔ²tai⁴⁵luəʔ²/§r",
+            "bidirectional": false
+        },
+        "cjy_wutai":{
+            "name":"§e忻州话§r",
+            "region":"§e山西忻州，中国§r",
+            "bidirectional": false
         }
     }
 }
