@@ -49,7 +49,7 @@
         },
         "cjy_cn":{
             "name":"§e晋语§r",
-            "region":"§e中国大陆§r",
+            "region":"§e山西太原，中国§r",
             "bidirectional": false
         },
         "hsn_cn":{
@@ -99,7 +99,7 @@
         },
         "dng":{
             "name":"§eХуэйзў йүян§r",
-            "region":"Җун Азия",
+            "region":"§eҖун Азия§r",
             "bidirectional": false
         }
     }
