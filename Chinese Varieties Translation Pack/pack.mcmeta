@@ -96,6 +96,11 @@
             "name":"§eㄅㄧㄠ ㄓㄨㄣˇ ㄏㄢˋ ㄩˇ (ㄓㄨˋ ㄧㄣ ㄈㄨˊ ㄏㄠˋ)§r",
             "region":"§eㄊㄞˊ ㄨㄢ§r",
             "bidirectional": false
+        },
+        "dng":{
+            "name":"§eХуэйзў йүян§r",
+            "region":"Җун Азия",
+            "bidirectional": false
         }
     }
 }
