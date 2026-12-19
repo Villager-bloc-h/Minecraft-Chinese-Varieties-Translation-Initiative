@@ -1,10 +1,10 @@
 {
     "pack": {
         "description": "Minecraft Chinese Varieties Translation Initiative",
-        "pack_format": 97,
-        "supported_formats": [ 11, 97 ],
+        "pack_format": 104,
+        "supported_formats": [ 11, 104 ],
         "min_format": 11,
-        "max_format": [ 97, 1 ]
+        "max_format": 104
     },
     "language":{
         "yue_cn":{
@@ -88,12 +88,12 @@
             "bidirectional": false
         },
         "cmn_latn":{
-            "name":"§eBiāozhǔn Hànyǔ (Hànyǔ Pīnyīn)§r",
+            "name":"§eBiāozhǔn Hànyǔ§r",
             "region":"§eZhōngguó Dàlù§r",
             "bidirectional": false
         },
         "cmn_bopo":{
-            "name":"§eㄅㄧㄠ ㄓㄨㄣˇ ㄏㄢˋ ㄩˇ (ㄓㄨˋ ㄧㄣ ㄈㄨˊ ㄏㄠˋ)§r",
+            "name":"§eㄍㄨㄛˊ ㄩˇ§r",
             "region":"§eㄊㄞˊ ㄨㄢ§r",
             "bidirectional": false
         },
